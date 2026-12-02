@@ -93,10 +93,10 @@
 <h2 align="center">⚡ Atividade recente</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#26](https://github.com/projetotedi/tedi-front/pull/26) in [projetotedi/tedi-front](https://github.com/projetotedi/tedi-front)
-2. 🎉 Merged PR [#28](https://github.com/projetotedi/tedi-front/pull/28) in [projetotedi/tedi-front](https://github.com/projetotedi/tedi-front)
-3. 🎉 Merged PR [#31](https://github.com/projetotedi/tedi-front/pull/31) in [projetotedi/tedi-front](https://github.com/projetotedi/tedi-front)
-4. 🎉 Merged PR [#30](https://github.com/projetotedi/tedi-back/pull/30) in [projetotedi/tedi-back](https://github.com/projetotedi/tedi-back)
+1. 🎉 Merged PR [#82](https://github.com/projetotedi/tedi-front/pull/82) in [projetotedi/tedi-front](https://github.com/projetotedi/tedi-front)
+2. 🎉 Merged PR [#79](https://github.com/projetotedi/tedi-back/pull/79) in [projetotedi/tedi-back](https://github.com/projetotedi/tedi-back)
+3. 💪 Opened PR [#82](https://github.com/projetotedi/tedi-front/pull/82) in [projetotedi/tedi-front](https://github.com/projetotedi/tedi-front)
+4. 💪 Opened PR [#79](https://github.com/projetotedi/tedi-back/pull/79) in [projetotedi/tedi-back](https://github.com/projetotedi/tedi-back)
 <!--END_SECTION:activity-->
 
 <hr/>
